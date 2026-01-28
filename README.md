@@ -1,7 +1,10 @@
 # AR Based Fruit Ninja
 
-An Augmented Reality (AR) version of the classic Fruit Ninja game that uses Hand Tracking to control the blade. Built with Python, OpenCV, and MediaPipe. 
+An Augmented Reality (AR) version of the classic Fruit Ninja game that uses Hand Tracking to control the blade. Built with:
 
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-green.svg)](https://opencv.org/)
+[![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand_Tracking-orange.svg)](https://developers.google.com/mediapipe) 
 ## 🎮 Features
 
 - **Hand Tracking Control**: Use your index finger tip as the blade to slice fruits in real-time.
